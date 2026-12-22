@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Featured open source" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<style>path{stroke-linejoin:round}text{fill:#1f2328}.l0{fill:#ebedf0;stroke:#ebedf0}.l1{fill:#bfe3fb;stroke:#bfe3fb}.l2{fill:#6cc0f5;stroke:#6cc0f5}.l3{fill:#1c8fe0;stroke:#1c8fe0}.l4{fill:#0553b1;stroke:#0553b1}.lo{fill:#6e7781;stroke:#6e7781}.ft{fill:#1f2328}.fm{fill:#59636e}.ff{fill:#6e7781}.fa{fill:#0553b1}.fd{fill:#0969da}.w{font-weight:700}.n{opacity:0}.cv{transform:scaleX(0)}@keyframes bl{50%{opacity:0}}.bl{animation:bl 1.1s steps(1) infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="1199" height="71" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<path class="l4" stroke-width="5.6" d="M42.8 32.8h8.4v8.4h-8.4z"/>
+<text x="64" y="43" font-size="20" textLength="96" class="ft w">projects</text>
+<text x="174" y="43" font-size="17" textLength="295.8" class="fm">gh repo list MZzzNn --limit 6</text>
+<rect class="bl" x="477.8" y="29" width="9" height="17" fill="#0553b1"/>
+</svg>
